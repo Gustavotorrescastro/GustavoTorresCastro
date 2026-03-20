@@ -16,8 +16,11 @@ Here are some of the projects and achievements I'm proud of:
   
 * Leader of the [Recife de Memórias](https://github.com/LHFalcao/Recife_de_Memorias/blob/main) project, a project focused on accessibility and short-term and long-term memory consolidation in elderly people with dementia.
 
-* Creator of the game [Hellbound BlackJack](https://github.com/BrunoAU/Hellbound_Blackjack)
+* Developer of the game [Hellbound BlackJack](https://github.com/BrunoAU/Hellbound_Blackjack)
 
+* Desenvolvedor do projeto [BRASA](https://github.com/BrunoAU/projetoBRASA) — (projeto acadêmico inacabado) — Portal de notícias em Django (Python) com HTML, CSS e JavaScript, incluindo filtros e recomendações.
+
+* Gestor e desenvolvedor do [Projeto JC](https://github.com/Gustavotorrescastro/ProjetoJC) (CESAR School) — Projeto do período com o Jornal do Commercio como cliente acadêmico, onde múltiplos grupos propuseram e prototiparam melhorias para um portal de notícias. Atuei na gestão do projeto e no desenvolvimento em Django com testes e deploy.
 ---
 
 ## How to Find Me
