@@ -1,7 +1,5 @@
 # 👋 Hello! I am Gustavo Torres Castro.
 
-📍 Recife, PE | 📧 [gustavotorrescastro@gmail.com](mailto:gustavotorrescastro@gmail.com) | [GitHub](https://github.com/Gustavotorrescastro) | [LinkedIn](https://www.linkedin.com/in/gustavotorrescastro)
-
 ## About me
 
 I'm a Computer Science student (4th semester, CESAR School, 2025.1–2028.2) with practical experience across backend, data, and web development — including Python, SQL, relational and non-relational databases, API integration, data pipelines, and CI/CD. I enjoy building full projects end-to-end, from database and backend to frontend and deployment.
@@ -50,6 +48,7 @@ Rural management platform. Frontend and backend development, API creation and in
 
 ## 📫 How to Find Me
 
+* 📍 Recife, PE
 * 📧 Work Email: [gtc@cesar.school](mailto:gtc@cesar.school)
 * 📧 Personal Email: [gustavotorrescastro@gmail.com](mailto:gustavotorrescastro@gmail.com)
 * 💼 [LinkedIn](https://www.linkedin.com/in/gustavotorrescastro)
