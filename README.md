@@ -42,8 +42,9 @@ Rural management platform. Frontend and backend development, API creation and in
 * **Web Application in Django** *(2025)* — Django, Relational Database, REST, Azure, CI/CD. Built a web app with a Django backend, relational database, and REST endpoints; implemented CI/CD pipeline and deployed to Microsoft Azure.
 * Leader of the [Recife de Memórias](https://github.com/LHFalcao/Recife_de_Memorias/blob/main) project — focused on accessibility and short/long-term memory consolidation for elderly people with dementia.
 * Developer of the game [Hellbound BlackJack](https://github.com/BrunoAU/Hellbound_Blackjack).
-* Desenvolvedor do projeto [BRASA](https://github.com/BrunoAU/projetoBRASA) — (projeto acadêmico inacabado) — Portal de notícias em Django (Python) com HTML, CSS e JavaScript, incluindo filtros e recomendações.
-* Gestor e desenvolvedor do [Projeto JC](https://github.com/Gustavotorrescastro/ProjetoJC) (CESAR School) — Projeto do período com o Jornal do Commercio como cliente acadêmico, onde múltiplos grupos propuseram e prototiparam melhorias para um portal de notícias. Atuei na gestão do projeto e no desenvolvimento em Django com testes e deploy.
+* Developer of the game [RainCife](https://github.com/Nobutann/RainCife).
+* Developer of the [BRASA](https://github.com/BrunoAU/projetoBRASA) project — (unfinished academic project) — a Django (Python) news portal with HTML, CSS, and JavaScript, including filters and recommendations.
+* Manager and developer of [Projeto JC](https://github.com/Gustavotorrescastro/ProjetoJC) (CESAR School) — a semester project with Jornal do Commercio as the academic client, where multiple groups proposed and prototyped improvements to a news portal. I worked on project management and Django development, including testing and deployment.
 
 ---
 
