@@ -1,30 +1,54 @@
 # 👋 Hello! I am Gustavo Torres Castro.
 
+📍 Recife, PE | 📧 gustavotorrescastro@gmail.com | [GitHub](https://github.com/Gustavotorrescastro) | [LinkedIn](https://www.linkedin.com/in/gustavotorrescastro)
+
 ## About me
 
-I am a second-year Computer Science student and I have already developed some skills in this short period of time.
-
-* Solid foundation in **Python, C, and JavaScript**, with strong proficiency in **web technologies including HTML and CSS**.
-
-* Currently exploring the **Java** language.
+I'm a Computer Science student (4th semester, CESAR School, 2025.1–2028.2) with practical experience across backend, data, and web development — including Python, SQL, relational and non-relational databases, API integration, data pipelines, and CI/CD. I enjoy building full projects end-to-end, from database and backend to frontend and deployment.
 
 ---
 
-## My Achievements and Projects
+## 🛠️ Technical Skills
 
-Here are some of the projects and achievements I'm proud of:
-  
-* Leader of the [Recife de Memórias](https://github.com/LHFalcao/Recife_de_Memorias/blob/main) project, a project focused on accessibility and short-term and long-term memory consolidation in elderly people with dementia.
+**Data & Databases:** Python, SQL, Data Modeling, PostgreSQL, MySQL, NoSQL, Pandas, Data Ingestion & Transformation (CSV & datasets)
 
-* Developer of the game [Hellbound BlackJack](https://github.com/BrunoAU/Hellbound_Blackjack)
+**Backend & APIs:** Django, FastAPI, REST APIs, System Integration, JSON, HTTP
 
+**Cloud & DevOps:** CI/CD, Git, GitHub, Azure, Vercel, Deployment & Version Control
+
+**Web Development:** JavaScript, TypeScript, React, HTML, CSS, Tailwind CSS
+
+**Visualization & Management:** Dashboards, Jira, Trello
+
+**Languages:** English (B2 — Intermediate-Advanced)
+
+---
+
+## 💼 Experience
+
+**NEST** — Intern *(Jun/2026 – Present)*
+Commercial & Technology — Supporting commercial activities alongside development, spreadsheet data manipulation, organization, and tracking.
+
+**Quakku** — Co-founder & Software Developer *(Jul/2026 – Present)*
+Smart project management platform. Frontend and backend development, API creation and integration, authentication, database management, and deployment. Hands-on with PostgreSQL, data modeling, dashboards, datasets, and CI/CD implementation.
+
+**Sollie** — Co-founder & Software Developer *(Feb/2026 – Jun/2026)*
+Rural management platform. Frontend and backend development, API creation and integration, authentication, and database management. Experience with SQL, CSV-based data ingestion/transformation pipelines, and dashboard development for data visualization.
+
+---
+
+## 🚀 Achievements & Projects
+
+* **Web Application in Django** *(2025)* — Django, Relational Database, REST, Azure, CI/CD. Built a web app with a Django backend, relational database, and REST endpoints; implemented CI/CD pipeline and deployed to Microsoft Azure.
+* Leader of the [Recife de Memórias](https://github.com/LHFalcao/Recife_de_Memorias/blob/main) project — focused on accessibility and short/long-term memory consolidation for elderly people with dementia.
+* Developer of the game [Hellbound BlackJack](https://github.com/BrunoAU/Hellbound_Blackjack).
 * Desenvolvedor do projeto [BRASA](https://github.com/BrunoAU/projetoBRASA) — (projeto acadêmico inacabado) — Portal de notícias em Django (Python) com HTML, CSS e JavaScript, incluindo filtros e recomendações.
-
 * Gestor e desenvolvedor do [Projeto JC](https://github.com/Gustavotorrescastro/ProjetoJC) (CESAR School) — Projeto do período com o Jornal do Commercio como cliente acadêmico, onde múltiplos grupos propuseram e prototiparam melhorias para um portal de notícias. Atuei na gestão do projeto e no desenvolvimento em Django com testes e deploy.
+
 ---
 
-## How to Find Me
+## 📫 How to Find Me
 
 * 📧 Work Email: `gtc@cesar.school`
 * 📧 Personal Email: `gustavotorrescastro@gmail.com`
-* 💼 [LinkedIn](www.linkedin.com/in/gustavotorrescastro)
+* 💼 [LinkedIn](https://www.linkedin.com/in/gustavotorrescastro)
