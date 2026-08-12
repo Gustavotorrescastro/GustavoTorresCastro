@@ -1,6 +1,6 @@
 # 👋 Hello! I am Gustavo Torres Castro.
 
-📍 Recife, PE | 📧 gustavotorrescastro@gmail.com | [GitHub](https://github.com/Gustavotorrescastro) | [LinkedIn](https://www.linkedin.com/in/gustavotorrescastro)
+📍 Recife, PE | 📧 [gustavotorrescastro@gmail.com](mailto:gustavotorrescastro@gmail.com) | [GitHub](https://github.com/Gustavotorrescastro) | [LinkedIn](https://www.linkedin.com/in/gustavotorrescastro)
 
 ## About me
 
@@ -49,6 +49,6 @@ Rural management platform. Frontend and backend development, API creation and in
 
 ## 📫 How to Find Me
 
-* 📧 Work Email: `gtc@cesar.school`
-* 📧 Personal Email: `gustavotorrescastro@gmail.com`
+* 📧 Work Email: [gtc@cesar.school](mailto:gtc@cesar.school)
+* 📧 Personal Email: [gustavotorrescastro@gmail.com](mailto:gustavotorrescastro@gmail.com)
 * 💼 [LinkedIn](https://www.linkedin.com/in/gustavotorrescastro)
