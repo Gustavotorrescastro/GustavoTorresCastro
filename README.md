@@ -24,9 +24,6 @@ I'm a Computer Science student (4th semester, CESAR School, 2025.1–2028.2) wit
 
 ## 💼 Experience
 
-**NEST** — Intern *(Jun/2026 – Present)*
-Commercial & Technology — Supporting commercial activities alongside development, spreadsheet data manipulation, organization, and tracking.
-
 **Quakku** — Co-founder & Software Developer *(Jul/2026 – Present)*
 Smart project management platform. Frontend and backend development, API creation and integration, authentication, database management, and deployment. Hands-on with PostgreSQL, data modeling, dashboards, datasets, and CI/CD implementation.
 
